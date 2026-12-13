@@ -3,7 +3,7 @@
 
 package:
   name: r-enrichwith
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: fd1c07136409b40bf8246400ef784bacfe74a8a0db19fa695a80a38b46e46e07
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
